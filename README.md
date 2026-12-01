@@ -67,9 +67,6 @@ The [Releases](https://github.com/unpins/oksh/releases) page has standalone bina
   screen (Ctrl-L). The binary carries a set of built-in terminal descriptions,
   so this works on a host with no `/usr/share/terminfo`.
 
-- **Windows via Cosmopolitan.** mingw can't host a Korn shell (no `fork`, job
-  control, or POSIX signals), so the Windows binary goes through cosmo.
-
 - **Tests.** oksh ships no test suite of its own (the portable OpenBSD ksh is a
   minimal build with no `make check` target), so there is nothing to wire; the
   release smoke test exercises the interpreter and a builtin.

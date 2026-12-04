@@ -34,7 +34,7 @@
       multicall = {
         programs = [{ name = "oksh"; }];
       };
-      license = "Public Domain";
+      license = "LicenseRef-PublicDomain";
 
       # oksh has -c; exercise the interpreter and a builtin to confirm argv
       # parsing on every ABI (incl. the cosmo PE).
